@@ -1,0 +1,25 @@
+{
+    "name": "Gridlock",
+    "short_name": "Gridlock",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F5F7F6",
+    "theme_color": "#176B5B",
+    "description": "Community traffic reports, route planning, and local traffic insights.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "gridlock-icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "gridlock-icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
