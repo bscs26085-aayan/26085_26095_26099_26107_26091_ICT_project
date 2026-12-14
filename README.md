@@ -40,4 +40,4 @@ The API is configured for local development and does not include sign-in. Do not
 
 The Gridlock logo is in `assets/brand/gridlock_logo.jpeg` and is also used as the web favicon. Source code and project configuration belong in Git. Generated files in `build/`, the local Python environment, logs, and `backend/gridlock.db` are ignored; the database can contain local or demonstration records.
 
-The current debug APK is generated at `build/app/outputs/flutter-apk/app-debug.apk`. Build artifacts are ignored by Git, so attach a finished APK to a GitHub Release if you want to share it. The debug APK is large; a release build can be generated separately for distribution.
+To build an Android APK locally, run `flutter build apk --release` from the project folder. Flutter writes it to `build/app/outputs/flutter-apk/app-release.apk`; generated APKs are excluded from Git so the repository contains the source project only.
